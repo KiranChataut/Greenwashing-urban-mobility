@@ -1,0 +1,14 @@
+pandas
+matplotlib
+seaborn
+nltk
+textblob
+vaderSentiment
+wordcloud
+scikit-learn
+gensim
+bertopic
+sentence-transformers
+umap-learn
+hdbscan
+PyMuPDF
